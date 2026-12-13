@@ -189,9 +189,7 @@ Final_Project_DEPI/
 |
 ├── Machine Learning project.zip              # Archived copy of the ML deliverables
 ├── Olist_SQL_Project.zip.zip                 # Archived copy of the SQL scripts
-├── power pi part.zip                         # Archived copy of the dashboard data layer
-├── دليل العرض والتوثيق التحليلي - مشروع Olist E-Commerce.pdf
-└── ميار.txt                                  # SQL Server deliverables guide
+└── power pi part.zip                         # Archived copy of the dashboard data layer
 ```
 
 | Folder | Purpose |
@@ -538,8 +536,7 @@ Import the five KPI files and, if needed, the order and customer extracts from `
 | Column-level data dictionary | `Machine Learning project/data/DATA_DICTIONARY (1).md` |
 | ML execution guide | `Machine Learning project/ReadME.MD` |
 | Python dependencies | `Machine Learning project/requirements .txt` |
-| SQL deliverables guide | `Mayar.txt` |
-| Presentation and analytical documentation (Arabic) | ` Olist E-Commerce.pdf` |
+| Presentation and analytical documentation (PDF) | Included at the repository root |
 | SQL scripts | `SQL/01_setup_olist.sql`, `SQL/02_queries_olist.sql` |
 | Model metrics and comparisons | `Machine Learning project/evaluation_reports/` |
 
