@@ -1,0 +1,668 @@
+Feature,Importance
+categorical__shipping_route_SP_RJ,0.08840302
+categorical__customer_state_RJ,0.060064074
+categorical__primary_seller_state_RJ,0.027183132
+numeric__month_cos,0.026053827
+categorical__customer_state_SP,0.026002206
+categorical__customer_state_SC,0.023755088
+categorical__customer_state_MG,0.019576766
+numeric__purchase_year,0.01882602
+binary__is_same_state,0.017862746
+categorical__customer_state_BA,0.017116802
+categorical__customer_state_AL,0.015808772
+categorical__customer_state_PE,0.014740723
+numeric__month_sin,0.014405235
+categorical__customer_state_PR,0.014362138
+log__freight_total,0.014315483
+numeric__purchase_quarter,0.013166762
+categorical__main_payment_type_credit_card,0.012380583
+categorical__primary_seller_state_SP,0.012154641
+log__estimated_delivery_days,0.011398997
+categorical__shipping_route_SP_AL,0.011234192
+categorical__customer_city_Campinas,0.011209308
+categorical__customer_city_Maceio,0.011044584
+log__n_sellers,0.010744417
+categorical__shipping_route_SP_SC,0.010587181
+log__n_products,0.010046787
+categorical__primary_seller_state_PR,0.010027642
+log__approval_days,0.009851565
+categorical__customer_city_Hortolandia,0.00969595
+categorical__shipping_route_SP_BA,0.009404812
+categorical__customer_city_Salvador,0.009320695
+categorical__customer_city_Porto Alegre,0.008567652
+categorical__customer_state_RS,0.0082183415
+categorical__customer_city_Sao Goncalo,0.008178946
+categorical__customer_state_PB,0.008144259
+categorical__customer_state_MA,0.0080870185
+categorical__primary_seller_state_RS,0.0077941697
+categorical__customer_city_Brasilia,0.0077165733
+categorical__shipping_route_RS_SP,0.0076321783
+categorical__customer_state_CE,0.0073239245
+categorical__customer_city_Joao Pessoa,0.0072218548
+categorical__customer_state_DF,0.0071335197
+log__n_items,0.007101791
+log__avg_item_weight,0.0070268125
+categorical__customer_state_MS,0.0069879894
+categorical__customer_city_Barueri,0.0069829067
+categorical__customer_city_Piracicaba,0.006932395
+log__payment_total,0.0066921297
+categorical__customer_city_Sorocaba,0.0066673504
+categorical__shipping_route_MG_PR,0.0065702754
+log__max_weight_g,0.0064414535
+categorical__customer_city_Mogi Das Cruzes,0.0062287147
+categorical__category_furniture_decor,0.006153499
+log__avg_item_volume,0.0061467513
+categorical__category_watches_gifts,0.0061088204
+categorical__shipping_route_PR_RJ,0.006081072
+categorical__customer_city_Uba,0.006038378
+log__items_value,0.0060363896
+categorical__customer_city_Sao Bernardo Do Campo,0.0060099084
+categorical__shipping_route_DF_SP,0.0058856998
+categorical__category_market_place,0.0058824313
+categorical__customer_city_Sao Jose,0.0058801104
+categorical__shipping_route_PR_SP,0.0057396246
+categorical__main_payment_type_debit_card,0.005707371
+categorical__shipping_route_SP_MA,0.005681386
+categorical__shipping_route_RJ_SP,0.005669535
+categorical__category_baby,0.0056089703
+categorical__shipping_route_MG_MG,0.005440597
+categorical__shipping_route_SP_MS,0.0054046162
+categorical__primary_seller_state_SC,0.005397116
+categorical__shipping_route_SP_DF,0.005341879
+categorical__customer_city_Taboao Da Serra,0.0053321775
+log__avg_item_value,0.00530963
+log__credit_card_value,0.0052998587
+binary__is_weekend,0.0052289236
+categorical__main_payment_type_boleto,0.005228305
+categorical__customer_city_infrequent_sklearn,0.0052100327
+categorical__shipping_route_MG_RS,0.0050224625
+categorical__customer_city_Rio De Janeiro,0.004989286
+categorical__customer_state_SE,0.004966105
+categorical__category_garden_tools,0.004897084
+categorical__customer_city_Porto Seguro,0.004891558
+categorical__category_bed_bath_table,0.004874385
+log__n_payments,0.0048247916
+categorical__category_housewares,0.004775533
+categorical__primary_seller_state_GO,0.0046969033
+log__freight_ratio,0.004678515
+categorical__category_cool_stuff,0.004671427
+log__total_weight_g,0.0045494516
+categorical__category_luggage_accessories,0.0044769314
+log__total_volume_cm3,0.0042538913
+categorical__category_stationery,0.0042393995
+log__installments,0.004106208
+categorical__customer_city_Catanduva,0.004087441
+categorical__customer_city_Limeira,0.0039292336
+categorical__customer_state_RR,0.0039106635
+categorical__customer_city_Blumenau,0.0038893616
+numeric__weekday_sin,0.0038141888
+categorical__category_books_imported,0.0037374366
+categorical__category_food,0.0034164847
+categorical__shipping_route_SP_PI,0.0033527454
+categorical__primary_seller_state_DF,0.0031061224
+categorical__customer_city_Caucaia,0.0030905595
+categorical__customer_city_Indaiatuba,0.0030731468
+categorical__category_health_beauty,0.0030540999
+categorical__category_furniture_living_room,0.0028018933
+categorical__category_computers_accessories,0.0027012127
+categorical__category_telephony,0.0026051789
+categorical__category_Uncategorized,0.0025182255
+categorical__customer_city_Balneario Camboriu,0.0024037291
+categorical__customer_city_Cuiaba,0.00227432
+categorical__category_sports_leisure,0.0018514835
+categorical__customer_city_Jaragua Do Sul,0.0018228138
+categorical__customer_city_Cabo Frio,0.0016851175
+numeric__weekday_cos,0.0015961285
+categorical__shipping_route_PR_SC,0.0014455926
+categorical__shipping_route_infrequent_sklearn,0.001368307
+categorical__category_toys,0.0013330618
+categorical__primary_seller_state_MS,0.0
+categorical__primary_seller_state_RN,0.0
+categorical__primary_seller_state_MT,0.0
+categorical__primary_seller_state_PE,0.0
+categorical__primary_seller_state_MG,0.0
+categorical__primary_seller_state_MA,0.0
+categorical__primary_seller_state_ES,0.0
+categorical__primary_seller_state_CE,0.0
+categorical__primary_seller_state_BA,0.0
+categorical__customer_city_Valparaiso De Goias,0.0
+categorical__customer_city_Vargem Grande Paulista,0.0
+categorical__customer_city_Varginha,0.0
+categorical__customer_city_Varzea Grande,0.0
+categorical__customer_city_Varzea Paulista,0.0
+categorical__customer_city_Xanxere,0.0
+categorical__customer_city_Vespasiano,0.0
+categorical__customer_city_Viamao,0.0
+categorical__customer_city_Vicosa,0.0
+categorical__customer_city_Videira,0.0
+categorical__customer_city_Vila Velha,0.0
+categorical__customer_city_Vinhedo,0.0
+categorical__customer_city_Vitoria,0.0
+categorical__customer_city_Vitoria Da Conquista,0.0
+categorical__customer_city_Volta Redonda,0.0
+categorical__customer_city_Vassouras,0.0
+categorical__category_dvds_blu_ray,0.0
+categorical__category_electronics,0.0
+categorical__category_fashio_female_clothing,0.0
+categorical__category_fashion_bags_accessories,0.0
+categorical__category_fashion_male_clothing,0.0
+categorical__category_fashion_shoes,0.0
+categorical__primary_seller_state_infrequent_sklearn,0.0
+categorical__customer_city_Andradina,0.0
+categorical__customer_city_Angra Dos Reis,0.0
+categorical__customer_city_Aparecida,0.0
+categorical__customer_city_Aparecida De Goiania,0.0
+categorical__customer_city_Apucarana,0.0
+categorical__customer_city_Aracaju,0.0
+categorical__customer_city_Aracatuba,0.0
+categorical__category_air_conditioning,0.0
+categorical__customer_city_Araguari,0.0
+categorical__customer_city_Arapiraca,0.0
+categorical__customer_city_Arapongas,0.0
+categorical__customer_city_Araraquara,0.0
+categorical__customer_state_PI,0.0
+categorical__customer_state_RN,0.0
+categorical__category_agro_industry_and_commerce,0.0
+categorical__customer_city_Votorantim,0.0
+categorical__category_art,0.0
+categorical__category_audio,0.0
+categorical__category_auto,0.0
+categorical__category_books_general_interest,0.0
+categorical__category_books_technical,0.0
+categorical__category_christmas_supplies,0.0
+categorical__customer_city_Votuporanga,0.0
+categorical__customer_city_Aracruz,0.0
+categorical__customer_city_Sao Jose Do Rio Pardo,0.0
+categorical__customer_city_Sao Joaquim Da Barra,0.0
+categorical__customer_city_Sao Joao Del Rei,0.0
+categorical__customer_city_Sao Joao De Meriti,0.0
+categorical__customer_city_Sao Joao Da Boa Vista,0.0
+categorical__customer_city_Sao Carlos,0.0
+categorical__customer_city_Sao Caetano Do Sul,0.0
+categorical__customer_city_Sao Bento Do Sul,0.0
+categorical__customer_city_Tupa,0.0
+categorical__customer_city_Sinop,0.0
+categorical__customer_city_Sete Lagoas,0.0
+categorical__customer_city_Sertaozinho,0.0
+categorical__customer_city_Serra,0.0
+categorical__customer_city_Saquarema,0.0
+categorical__customer_city_Sapucaia Do Sul,0.0
+categorical__customer_city_Sao Vicente,0.0
+categorical__customer_city_Sao Sebastiao Do Paraiso,0.0
+categorical__customer_city_Santos,0.0
+categorical__customer_city_Barreiras,0.0
+categorical__customer_city_Barra Mansa,0.0
+categorical__customer_city_Barra Do Pirai,0.0
+categorical__customer_city_Barbacena,0.0
+categorical__customer_city_Bage,0.0
+categorical__customer_city_Avare,0.0
+categorical__customer_city_Atibaia,0.0
+categorical__customer_city_Assis,0.0
+categorical__customer_city_Sao Jose Do Rio Preto,0.0
+categorical__customer_city_Artur Nogueira,0.0
+categorical__customer_city_Arraial Do Cabo,0.0
+categorical__customer_city_Santa Barbara D'Oeste,0.0
+categorical__customer_city_Santa Barbara,0.0
+categorical__customer_city_Salto,0.0
+categorical__customer_city_Sao Leopoldo,0.0
+categorical__customer_city_Sao Jose Dos Pinhais,0.0
+categorical__customer_city_Sao Jose Dos Campos,0.0
+categorical__customer_city_Aruja,0.0
+categorical__customer_city_Sumare,0.0
+categorical__customer_city_Sobral,0.0
+categorical__customer_city_Valinhos,0.0
+categorical__customer_city_Valenca,0.0
+categorical__customer_city_Uruguaiana,0.0
+categorical__customer_city_Uniao Da Vitoria,0.0
+categorical__customer_city_Unai,0.0
+categorical__customer_city_Umuarama,0.0
+categorical__customer_city_Sao Sebastiao,0.0
+categorical__customer_city_Uberaba,0.0
+categorical__customer_city_Ubatuba,0.0
+categorical__category_drinks,0.0
+categorical__customer_city_Tubarao,0.0
+categorical__customer_city_Tres Rios,0.0
+categorical__customer_city_Tres Lagoas,0.0
+categorical__customer_city_Tres Coracoes,0.0
+categorical__customer_city_Tremembe,0.0
+categorical__customer_city_Uberlandia,0.0
+categorical__customer_city_Sao Roque,0.0
+categorical__customer_city_Sao Pedro Da Aldeia,0.0
+categorical__customer_city_Sao Paulo,0.0
+categorical__customer_city_Sao Miguel Do Oeste,0.0
+categorical__customer_city_Sao Mateus,0.0
+categorical__customer_city_Sao Luis,0.0
+categorical__customer_city_Sao Lourenco,0.0
+categorical__customer_city_Toledo,0.0
+categorical__customer_city_Suzano,0.0
+categorical__customer_city_Tijucas,0.0
+categorical__customer_city_Tiete,0.0
+categorical__customer_city_Teresopolis,0.0
+categorical__customer_city_Teresina,0.0
+categorical__customer_city_Teofilo Otoni,0.0
+categorical__customer_city_Telemaco Borba,0.0
+categorical__customer_city_Taubate,0.0
+categorical__customer_city_Tatui,0.0
+categorical__customer_city_Taquaritinga,0.0
+categorical__customer_city_Timoteo,0.0
+categorical__shipping_route_RJ_MG,0.0
+categorical__shipping_route_RJ_MS,0.0
+categorical__shipping_route_RJ_PA,0.0
+categorical__shipping_route_RJ_PE,0.0
+categorical__shipping_route_RJ_PR,0.0
+categorical__shipping_route_RJ_RJ,0.0
+categorical__shipping_route_RJ_RS,0.0
+categorical__shipping_route_RJ_SC,0.0
+categorical__shipping_route_RN_RN,0.0
+categorical__shipping_route_RS_BA,0.0
+categorical__shipping_route_PR_CE,0.0
+categorical__shipping_route_PR_DF,0.0
+categorical__shipping_route_PR_ES,0.0
+categorical__shipping_route_PR_GO,0.0
+categorical__shipping_route_PR_MA,0.0
+categorical__category_home_appliances,0.0
+categorical__shipping_route_MG_SE,0.0
+categorical__shipping_route_MG_SC,0.0
+categorical__shipping_route_MG_RN,0.0
+categorical__shipping_route_MG_RJ,0.0
+categorical__shipping_route_MG_PI,0.0
+categorical__shipping_route_MG_PE,0.0
+categorical__shipping_route_MG_PB,0.0
+categorical__shipping_route_PR_MG,0.0
+categorical__shipping_route_MG_MT,0.0
+categorical__shipping_route_PR_RS,0.0
+categorical__shipping_route_PR_PR,0.0
+categorical__shipping_route_PR_PE,0.0
+categorical__shipping_route_PR_PB,0.0
+categorical__shipping_route_PR_PA,0.0
+categorical__shipping_route_PR_MT,0.0
+categorical__shipping_route_PR_MS,0.0
+categorical__shipping_route_MG_PA,0.0
+categorical__shipping_route_SP_PR,0.0
+categorical__shipping_route_SP_PE,0.0
+categorical__shipping_route_SP_GO,0.0
+categorical__shipping_route_SP_MG,0.0
+categorical__shipping_route_SP_AM,0.0
+categorical__shipping_route_SP_AC,0.0
+categorical__shipping_route_SC_SP,0.0
+categorical__shipping_route_RJ_GO,0.0
+categorical__shipping_route_SP_PA,0.0
+categorical__shipping_route_SP_MT,0.0
+binary__used_voucher,0.0
+categorical__customer_city_Araxa,0.0
+categorical__customer_city_Araucaria,0.0
+categorical__customer_city_Araruama,0.0
+categorical__customer_city_Araras,0.0
+categorical__customer_city_Botucatu,0.0
+categorical__shipping_route_SP_PB,0.0
+categorical__shipping_route_RJ_ES,0.0
+categorical__shipping_route_RJ_DF,0.0
+categorical__shipping_route_RJ_CE,0.0
+categorical__shipping_route_RJ_BA,0.0
+categorical__shipping_route_SC_PE,0.0
+categorical__shipping_route_SC_MT,0.0
+categorical__shipping_route_SC_MS,0.0
+categorical__shipping_route_SP_RN,0.0
+categorical__shipping_route_SP_AP,0.0
+categorical__shipping_route_RS_GO,0.0
+categorical__shipping_route_RS_DF,0.0
+categorical__shipping_route_SP_TO,0.0
+categorical__shipping_route_SP_SP,0.0
+categorical__shipping_route_SP_SE,0.0
+categorical__shipping_route_SP_RS,0.0
+categorical__shipping_route_SP_RO,0.0
+categorical__shipping_route_SC_MG,0.0
+categorical__category_fashion_sport,0.0
+categorical__category_tablets_printing_image,0.0
+categorical__category_small_appliances,0.0
+categorical__category_signaling_and_security,0.0
+categorical__category_pet_shop,0.0
+categorical__category_perfumery,0.0
+categorical__category_office_furniture,0.0
+categorical__shipping_route_MG_SP,0.0
+categorical__category_kitchen_dining_laundry_garden_furniture,0.0
+categorical__category_industry_commerce_and_business,0.0
+categorical__shipping_route_DF_RJ,0.0
+categorical__shipping_route_DF_PR,0.0
+categorical__shipping_route_DF_MG,0.0
+categorical__shipping_route_DF_DF,0.0
+categorical__shipping_route_DF_BA,0.0
+categorical__shipping_route_BA_SP,0.0
+categorical__category_musical_instruments,0.0
+categorical__category_costruction_tools_tools,0.0
+categorical__category_costruction_tools_garden,0.0
+categorical__category_construction_tools_safety,0.0
+categorical__category_construction_tools_lights,0.0
+categorical__category_construction_tools_construction,0.0
+categorical__category_consoles_games,0.0
+categorical__category_computers,0.0
+categorical__category_fashion_underwear_beach,0.0
+categorical__category_home_confort,0.0
+categorical__category_home_appliances_2,0.0
+categorical__customer_city_Americana,0.0
+categorical__category_furniture_mattress_and_upholstery,0.0
+categorical__category_furniture_bedroom,0.0
+categorical__category_food_drink,0.0
+categorical__category_flowers,0.0
+categorical__category_fixed_telephony,0.0
+categorical__category_home_construction,0.0
+categorical__customer_state_AM,0.0
+categorical__customer_state_AC,0.0
+categorical__customer_city_Alvorada,0.0
+categorical__customer_city_Almirante Tamandare,0.0
+categorical__customer_city_Alfenas,0.0
+categorical__customer_city_Alagoinhas,0.0
+categorical__customer_city_Adamantina,0.0
+categorical__shipping_route_BA_RJ,0.0
+categorical__customer_state_RO,0.0
+categorical__shipping_route_ES_SP,0.0
+categorical__shipping_route_ES_RJ,0.0
+categorical__shipping_route_ES_MG,0.0
+categorical__shipping_route_PR_BA,0.0
+categorical__shipping_route_PR_AL,0.0
+categorical__shipping_route_PE_SP,0.0
+categorical__shipping_route_PE_MG,0.0
+categorical__customer_state_TO,0.0
+categorical__shipping_route_BA_PE,0.0
+categorical__shipping_route_BA_MG,0.0
+categorical__shipping_route_BA_BA,0.0
+categorical__main_payment_type_voucher,0.0
+categorical__category_infrequent_sklearn,0.0
+categorical__shipping_route_MG_MS,0.0
+categorical__shipping_route_MG_MA,0.0
+categorical__customer_state_AP,0.0
+categorical__shipping_route_MG_ES,0.0
+categorical__shipping_route_MG_DF,0.0
+categorical__shipping_route_MG_CE,0.0
+categorical__shipping_route_MG_BA,0.0
+categorical__shipping_route_MG_AL,0.0
+categorical__shipping_route_GO_SP,0.0
+categorical__shipping_route_GO_RJ,0.0
+categorical__shipping_route_GO_MG,0.0
+categorical__shipping_route_MG_GO,0.0
+categorical__customer_city_Garanhuns,0.0
+categorical__customer_city_Franco Da Rocha,0.0
+categorical__customer_city_Francisco Morato,0.0
+categorical__customer_city_Francisco Beltrao,0.0
+categorical__customer_city_Franca,0.0
+categorical__customer_city_Foz Do Iguacu,0.0
+categorical__customer_city_Fortaleza,0.0
+categorical__customer_city_Santa Cruz Do Sul,0.0
+categorical__customer_city_Formiga,0.0
+categorical__customer_city_Florianopolis,0.0
+categorical__customer_city_Ferraz De Vasconcelos,0.0
+categorical__customer_city_Fernandopolis,0.0
+categorical__customer_city_Feira De Santana,0.0
+categorical__customer_city_Fazenda Rio Grande,0.0
+categorical__customer_city_Extrema,0.0
+categorical__customer_city_Ilhabela,0.0
+categorical__customer_city_Formosa,0.0
+categorical__customer_city_Catalao,0.0
+categorical__customer_city_Cataguases,0.0
+categorical__customer_city_Eunapolis,0.0
+categorical__customer_city_Esteio,0.0
+categorical__customer_city_Erechim,0.0
+categorical__customer_city_Embu-Guacu,0.0
+categorical__customer_city_Embu Das Artes,0.0
+categorical__customer_city_Duque De Caxias,0.0
+categorical__customer_city_Goiania,0.0
+categorical__customer_city_Dourados,0.0
+categorical__customer_city_Divinopolis,0.0
+categorical__customer_city_Diadema,0.0
+categorical__customer_city_Curvelo,0.0
+categorical__customer_city_Curitiba,0.0
+categorical__customer_city_Cubatao,0.0
+categorical__customer_city_Cruzeiro,0.0
+categorical__customer_city_Criciuma,0.0
+categorical__customer_city_Dracena,0.0
+categorical__customer_city_Itajai,0.0
+categorical__customer_city_Itaguai,0.0
+categorical__customer_city_Itabuna,0.0
+categorical__customer_city_Itaborai,0.0
+categorical__customer_city_Itabirito,0.0
+categorical__customer_city_Itabira,0.0
+categorical__customer_city_Ipatinga,0.0
+categorical__customer_city_Imperatriz,0.0
+categorical__customer_city_Ijui,0.0
+categorical__customer_city_Ilheus,0.0
+categorical__customer_city_Jandira,0.0
+categorical__customer_city_Jaguariuna,0.0
+categorical__customer_city_Jacarei,0.0
+categorical__customer_city_Jaboticabal,0.0
+categorical__customer_city_Jaboatao Dos Guararapes,0.0
+categorical__customer_city_Itupeva,0.0
+categorical__customer_city_Itumbiara,0.0
+categorical__customer_city_Imbituba,0.0
+categorical__customer_city_Ibirite,0.0
+categorical__customer_city_Guaxupe,0.0
+categorical__customer_city_Guarulhos,0.0
+categorical__customer_city_Guaruja,0.0
+categorical__customer_city_Guaratingueta,0.0
+categorical__customer_city_Guarapuava,0.0
+categorical__customer_city_Guarapari,0.0
+categorical__customer_city_Guanambi,0.0
+categorical__customer_city_Itajuba,0.0
+categorical__customer_city_Guaiba,0.0
+categorical__customer_city_Gravatai,0.0
+categorical__customer_city_Gramado,0.0
+categorical__customer_city_Governador Valadares,0.0
+categorical__customer_city_Itaperuna,0.0
+categorical__customer_city_Itapema,0.0
+categorical__customer_city_Itapecerica Da Serra,0.0
+categorical__customer_city_Itanhaem,0.0
+categorical__customer_city_Guaira,0.0
+categorical__customer_state_ES,0.0
+categorical__customer_city_Boituva,0.0
+categorical__customer_city_Boa Vista,0.0
+categorical__customer_city_Birigui,0.0
+categorical__customer_city_Betim,0.0
+categorical__customer_city_Bertioga,0.0
+categorical__customer_city_Bento Goncalves,0.0
+categorical__customer_city_Belo Horizonte,0.0
+categorical__customer_city_Caxias Do Sul,0.0
+categorical__customer_city_Belem,0.0
+categorical__customer_city_Bebedouro,0.0
+categorical__customer_city_Bauru,0.0
+categorical__customer_city_Barretos,0.0
+categorical__customer_city_Campina Grande,0.0
+categorical__customer_city_Camboriu,0.0
+categorical__customer_city_Cambe,0.0
+categorical__customer_city_Camacari,0.0
+categorical__customer_city_Belford Roxo,0.0
+categorical__shipping_route_SC_GO,0.0
+categorical__customer_city_Bom Despacho,0.0
+categorical__shipping_route_RS_MG,0.0
+categorical__shipping_route_RS_PR,0.0
+categorical__shipping_route_SP_ES,0.0
+categorical__shipping_route_SC_ES,0.0
+categorical__shipping_route_SC_DF,0.0
+categorical__shipping_route_SC_BA,0.0
+categorical__customer_state_GO,0.0
+categorical__shipping_route_RS_RS,0.0
+categorical__shipping_route_RS_RJ,0.0
+categorical__shipping_route_SC_SC,0.0
+categorical__shipping_route_SC_RS,0.0
+categorical__shipping_route_SC_RJ,0.0
+categorical__shipping_route_SC_PR,0.0
+categorical__customer_state_PA,0.0
+categorical__customer_state_MT,0.0
+categorical__shipping_route_RS_SC,0.0
+categorical__customer_city_Campos Dos Goytacazes,0.0
+categorical__customer_city_Campo Mourao,0.0
+categorical__customer_city_Campo Limpo Paulista,0.0
+categorical__customer_city_Campo Largo,0.0
+categorical__customer_city_Campo Grande,0.0
+categorical__customer_city_Campo Bom,0.0
+categorical__customer_city_Cotia,0.0
+categorical__customer_city_Cosmopolis,0.0
+categorical__customer_city_Caldas Novas,0.0
+categorical__customer_city_Contagem,0.0
+categorical__customer_city_Conselheiro Lafaiete,0.0
+categorical__customer_city_Congonhas,0.0
+categorical__customer_city_Concordia,0.0
+categorical__customer_city_Colombo,0.0
+categorical__customer_city_Colatina,0.0
+categorical__customer_city_Cianorte,0.0
+categorical__customer_city_Chapeco,0.0
+categorical__customer_city_Coronel Fabriciano,0.0
+categorical__customer_city_Cajamar,0.0
+categorical__customer_city_Caieiras,0.0
+categorical__customer_city_Cachoeiro De Itapemirim,0.0
+categorical__customer_city_Cachoeirinha,0.0
+categorical__customer_city_Cachoeira Do Sul,0.0
+categorical__customer_city_Cacapava,0.0
+categorical__customer_city_Cacador,0.0
+categorical__customer_city_Brusque,0.0
+categorical__customer_city_Canoas,0.0
+categorical__customer_city_Cascavel,0.0
+categorical__customer_city_Caruaru,0.0
+categorical__customer_city_Cariacica,0.0
+categorical__customer_city_Caratinga,0.0
+categorical__customer_city_Carapicuiba,0.0
+categorical__customer_city_Caraguatatuba,0.0
+categorical__customer_city_Capivari,0.0
+categorical__customer_city_Capao Da Canoa,0.0
+categorical__customer_city_Braganca Paulista,0.0
+categorical__customer_city_Pedro Leopoldo,0.0
+categorical__customer_city_Pedreira,0.0
+categorical__customer_city_Paulo Afonso,0.0
+categorical__customer_city_Paulista,0.0
+categorical__customer_city_Paulinia,0.0
+categorical__customer_city_Patrocinio,0.0
+categorical__customer_city_Patos De Minas,0.0
+categorical__customer_city_Ituiutaba,0.0
+categorical__customer_city_Passos,0.0
+categorical__customer_city_Queimados,0.0
+categorical__customer_city_Promissao,0.0
+categorical__customer_city_Presidente Prudente,0.0
+categorical__customer_city_Praia Grande,0.0
+categorical__customer_city_Pouso Alegre,0.0
+categorical__customer_city_Porto Velho,0.0
+categorical__customer_city_Ponte Nova,0.0
+categorical__customer_city_Pato Branco,0.0
+categorical__customer_city_Paranagua,0.0
+categorical__customer_city_Paracatu,0.0
+categorical__customer_city_Paracambi,0.0
+categorical__customer_city_Para De Minas,0.0
+categorical__customer_city_Palmas,0.0
+categorical__customer_city_Palhoca,0.0
+categorical__customer_city_Ouro Preto,0.0
+categorical__customer_city_Ouro Branco,0.0
+categorical__customer_city_Pelotas,0.0
+categorical__customer_city_Osasco,0.0
+categorical__customer_city_Olinda,0.0
+categorical__customer_city_Pinhais,0.0
+categorical__customer_city_Pindamonhangaba,0.0
+categorical__customer_city_Petropolis,0.0
+categorical__customer_city_Petrolina,0.0
+categorical__customer_city_Peruibe,0.0
+categorical__customer_city_Penapolis,0.0
+categorical__customer_city_Ourinhos,0.0
+categorical__customer_city_Registro,0.0
+categorical__customer_city_Recife,0.0
+categorical__customer_city_Santo Antonio De Padua,0.0
+categorical__customer_city_Santo Angelo,0.0
+categorical__customer_city_Santo Andre,0.0
+categorical__customer_city_Santarem,0.0
+categorical__customer_city_Santana De Parnaiba,0.0
+categorical__customer_city_Santa Rita Do Sapucai,0.0
+categorical__customer_city_Ponta Grossa,0.0
+categorical__customer_city_Santa Luzia,0.0
+categorical__customer_city_Santa Isabel,0.0
+categorical__customer_city_Santa Fe Do Sul,0.0
+categorical__shipping_route_SP_CE,0.0
+categorical__customer_city_Santa Cruz Do Rio Pardo,0.0
+categorical__customer_city_Anapolis,0.0
+categorical__customer_city_Ananindeua,0.0
+categorical__customer_city_Amparo,0.0
+categorical__customer_city_Santa Maria,0.0
+categorical__customer_city_Pocos De Caldas,0.0
+categorical__customer_city_Poa,0.0
+categorical__customer_city_Piumhii,0.0
+categorical__customer_city_Pirassununga,0.0
+categorical__customer_city_Pirapora,0.0
+categorical__customer_city_Sabara,0.0
+categorical__customer_city_Rondonopolis,0.0
+categorical__customer_city_Rio Verde,0.0
+categorical__customer_city_Resende,0.0
+categorical__customer_city_Rio Do Sul,0.0
+categorical__customer_city_Rio Das Ostras,0.0
+categorical__customer_city_Rio Claro,0.0
+categorical__customer_city_Rio Branco,0.0
+categorical__customer_city_Rio Bonito,0.0
+categorical__customer_city_Ribeirao Preto,0.0
+categorical__customer_city_Ribeirao Pires,0.0
+categorical__customer_city_Ribeirao Das Neves,0.0
+categorical__customer_city_Rio Grande,0.0
+categorical__customer_city_Joacaba,0.0
+categorical__customer_city_Jequie,0.0
+categorical__customer_city_Jau,0.0
+categorical__customer_city_Jatai,0.0
+categorical__customer_city_Manaus,0.0
+categorical__customer_city_Mairipora,0.0
+categorical__customer_city_Mage,0.0
+categorical__customer_city_Macapa,0.0
+categorical__customer_city_Paranavai,0.0
+categorical__customer_city_Luziania,0.0
+categorical__customer_city_Luis Eduardo Magalhaes,0.0
+categorical__customer_city_Louveira,0.0
+categorical__customer_city_Lorena,0.0
+categorical__customer_city_Londrina,0.0
+categorical__customer_city_Lins,0.0
+categorical__customer_city_Linhares,0.0
+categorical__customer_city_Lencois Paulista,0.0
+categorical__customer_city_Macae,0.0
+categorical__customer_city_Itu,0.0
+categorical__customer_city_Itauna,0.0
+categorical__customer_city_Itatiba,0.0
+categorical__customer_city_Itaquaquecetuba,0.0
+categorical__customer_city_Itapira,0.0
+categorical__customer_city_Itapevi,0.0
+categorical__customer_city_Itapeva,0.0
+categorical__customer_city_Itapetininga,0.0
+categorical__customer_city_Joao Monlevade,0.0
+categorical__customer_city_Lauro De Freitas,0.0
+categorical__customer_city_Lajeado,0.0
+categorical__customer_city_Lagoa Santa,0.0
+categorical__customer_city_Lages,0.0
+categorical__customer_city_Jundiai,0.0
+categorical__customer_city_Juiz De Fora,0.0
+categorical__customer_city_Juazeiro,0.0
+categorical__customer_city_Joinville,0.0
+categorical__customer_city_Lavras,0.0
+categorical__customer_city_Nova Odessa,0.0
+categorical__customer_city_Nova Lima,0.0
+categorical__customer_city_Nova Iguacu,0.0
+categorical__customer_city_Nova Friburgo,0.0
+categorical__customer_city_Niteroi,0.0
+categorical__customer_city_Nilopolis,0.0
+categorical__customer_city_Natal,0.0
+categorical__customer_city_Muriae,0.0
+categorical__customer_city_Leme,0.0
+categorical__customer_city_Montes Claros,0.0
+categorical__customer_city_Montenegro,0.0
+categorical__customer_city_Monte Mor,0.0
+categorical__customer_city_Monte Alto,0.0
+categorical__customer_city_Passo Fundo,0.0
+categorical__customer_city_Parnamirim,0.0
+categorical__customer_city_Parnaiba,0.0
+categorical__customer_city_Parauapebas,0.0
+categorical__customer_city_Mossoro,0.0
+categorical__customer_city_Mongagua,0.0
+categorical__customer_city_Mogi-Guacu,0.0
+categorical__customer_city_Mogi Mirim,0.0
+categorical__customer_city_Mococa,0.0
+categorical__customer_city_Mirassol,0.0
+categorical__customer_city_Miguel Pereira,0.0
+categorical__customer_city_Mesquita,0.0
+categorical__customer_city_Maua,0.0
+categorical__customer_city_Nova Serrana,0.0
+categorical__customer_city_Maringa,0.0
+categorical__customer_city_Marilia,0.0
+categorical__customer_city_Marica,0.0
+categorical__customer_city_Mariana,0.0
+categorical__customer_city_Marechal Candido Rondon,0.0
+categorical__customer_city_Manhuacu,0.0
+categorical__customer_city_Olimpia,0.0
+categorical__customer_city_Novo Hamburgo,0.0
+categorical__customer_city_Matao,0.0
