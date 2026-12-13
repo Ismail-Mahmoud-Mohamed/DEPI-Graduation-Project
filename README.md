@@ -538,8 +538,8 @@ Import the five KPI files and, if needed, the order and customer extracts from `
 | Column-level data dictionary | `Machine Learning project/data/DATA_DICTIONARY (1).md` |
 | ML execution guide | `Machine Learning project/ReadME.MD` |
 | Python dependencies | `Machine Learning project/requirements .txt` |
-| SQL deliverables guide | `ميار.txt` |
-| Presentation and analytical documentation (Arabic) | `دليل العرض والتوثيق التحليلي - مشروع Olist E-Commerce.pdf` |
+| SQL deliverables guide | `Mayar.txt` |
+| Presentation and analytical documentation (Arabic) | ` Olist E-Commerce.pdf` |
 | SQL scripts | `SQL/01_setup_olist.sql`, `SQL/02_queries_olist.sql` |
 | Model metrics and comparisons | `Machine Learning project/evaluation_reports/` |
 
